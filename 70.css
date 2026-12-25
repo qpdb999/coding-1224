@@ -1,0 +1,170 @@
+/*
+CSS 가상 클래스와 가상 요소
+
+오늘 배운 내용
+
+이번에는 CSS에서 가상 클래스와 가상 요소를 사용하는 방법을 배웠다.
+
+가상 클래스는 요소의 특정 상태나 조건에 따라 스타일을 적용하는 기능이다.
+
+가상 요소는 요소의 특정 부분을 선택하거나 실제 HTML에 작성하지 않은 꾸밈 요소를 추가하는 기능이다.
+
+대표적인 가상 클래스로 hover, active, focus, first-child가 있다.
+
+대표적인 가상 요소로 before, after, first-letter, first-line이 있다.
+
+이 기능들을 사용하면 HTML 구조를 크게 변경하지 않고도 다양한 디자인을 만들 수 있다.
+
+
+정의
+
+가상 클래스
+
+hover
+마우스를 요소 위에 올렸을 때 스타일을 적용한다.
+
+active
+요소를 마우스로 누르고 있는 동안 스타일을 적용한다.
+
+focus
+입력창이나 버튼 등이 포커스를 받았을 때 스타일을 적용한다.
+
+first-child
+부모 요소 안에서 첫 번째 자식 요소를 선택한다.
+
+last-child
+부모 요소 안에서 마지막 자식 요소를 선택한다.
+
+
+가상 요소
+
+before
+요소의 내용 앞에 꾸밈 요소를 추가한다.
+
+after
+요소의 내용 뒤에 꾸밈 요소를 추가한다.
+
+first-letter
+요소의 첫 글자를 선택한다.
+
+first-line
+요소의 첫 번째 줄을 선택한다.
+
+
+사용 방법
+
+1. hover 사용하기
+
+.button {
+    background-color: blue;
+    color: white;
+}
+
+.button:hover {
+    background-color: skyblue;
+}
+
+2. active 사용하기
+
+.button:active {
+    background-color: navy;
+}
+
+3. focus 사용하기
+
+.input:focus {
+    border: 2px solid blue;
+    outline: none;
+}
+
+4. first-child 사용하기
+
+li:first-child {
+    color: red;
+}
+
+5. before 사용하기
+
+.title::before {
+    content: "NEW ";
+    color: red;
+}
+
+6. after 사용하기
+
+.title::after {
+    content: "!";
+    color: blue;
+}
+
+7. first-letter 사용하기
+
+p::first-letter {
+    font-size: 30px;
+    color: red;
+}
+
+
+코드 분석
+
+.button:hover는 버튼 위에 마우스를 올렸을 때 적용된다.
+
+.button:active는 버튼을 누르고 있는 동안 적용된다.
+
+.input:focus는 입력창에 포커스가 있을 때 테두리를 변경한다.
+
+li:first-child는 부모 요소의 첫 번째 자식인 li를 선택한다.
+
+.title::before는 제목 내용 앞에 NEW라는 글자를 추가한다.
+
+.title::after는 제목 내용 뒤에 느낌표를 추가한다.
+
+content는 before와 after에서 추가할 내용을 지정하는 속성이다.
+
+first-letter는 글자의 첫 부분에 별도의 스타일을 적용한다.
+
+
+내가 한 것
+
+가상 클래스를 사용하여 마우스 상태나 요소의 위치에 따라 스타일이 달라지도록 연습했다.
+
+hover와 active를 사용하여 버튼의 상태별 색상을 변경했다.
+
+before와 after를 사용하여 HTML을 직접 수정하지 않고도 글자와 꾸밈 요소를 추가하는 방법을 알아보았다.
+
+
+복습하면서 알게 된 점
+
+가상 클래스는 요소의 상태나 조건에 따라 스타일을 적용한다.
+
+가상 요소는 요소의 특정 부분을 선택하거나 꾸밈 요소를 추가한다.
+
+hover는 마우스를 올렸을 때 적용되고 active는 누르고 있는 동안 적용된다.
+
+before와 after를 사용할 때는 content 속성이 필요하다.
+
+가상 클래스는 콜론 하나를 사용하고 가상 요소는 콜론 두 개를 사용하는 것이 일반적이다.
+
+
+AI 활용 복습 문제
+
+문제 1. 마우스를 요소 위에 올렸을 때 스타일을 적용하는 가상 클래스는 무엇인가?
+
+정답: :hover
+
+문제 2. 버튼을 누르고 있는 동안 스타일을 적용하는 가상 클래스는 무엇인가?
+
+정답: :active
+
+문제 3. 요소의 내용 앞에 꾸밈 요소를 추가하는 가상 요소는 무엇인가?
+
+정답: ::before
+
+문제 4. before와 after에서 추가할 내용을 지정하는 속성은 무엇인가?
+
+정답: content
+
+문제 5. 가상 클래스와 가상 요소의 작성 방식은 어떻게 다른가?
+
+정답: 가상 클래스는 콜론 하나를 사용하고 가상 요소는 콜론 두 개를 사용한다.
+*/
